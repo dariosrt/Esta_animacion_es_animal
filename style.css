@@ -1,0 +1,198 @@
+
+
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    justify-items: center;
+}
+
+#loading-container{
+    width: 250px;
+    height: 250px;
+    border: 2px black solid;
+    background-position: center;
+
+    display: grid;
+    justify-items: center;
+
+
+    position:relative;
+}
+
+img{
+    position: absolute;
+    overflow: hidden;
+}
+#texto-cargando{
+    position: absolute;
+    overflow: hidden;
+    margin-top: 60px;
+    font-family: 'Flame Regular', sans-serif;
+    animation: animacion_texto 4s infinite;
+
+}
+
+#loading-container :first-child{
+    width: 80px;
+    /* margin-top: 150px;
+    margin-left: -10px; */
+
+    animation: animar_hamster 0.38s linear infinite;
+}
+#loading-container :nth-child(2){
+    width: 28px;
+    /* margin-top: 183px;
+    margin-left: -40px;
+    transform: rotateZ(-42deg); */
+
+    animation: animar_pata_trasera 0.38s linear infinite;
+}
+#loading-container :nth-child(3){
+    width: 28px;
+    /* margin-top: 175px;
+    margin-left: 16px;
+    transform: rotateZ(75deg); */
+
+    animation: animar_pata_delantera 0.38s linear infinite;
+}
+#loading-container :nth-child(4){
+    width: 235px;
+
+    animation: girar_rueda 1.8s linear infinite;
+}
+
+
+
+
+@keyframes girar_rueda{
+    0%{transform: rotatez(0deg);}
+    0%{transform: rotatez(-360deg);}
+}
+
+@keyframes animar_hamster{
+    0%{
+        margin-top: 150px;
+        margin-left: -10px;
+        transform: rotateZ(0deg);
+    }
+    20%{
+        margin-top: 145px;
+        margin-left: 5px;
+        transform: rotateZ(-7deg);
+    }
+    50%{
+        margin-top: 145px;
+        margin-left: 20px;
+        transform: rotateZ(3deg);
+    }
+    75%{
+        margin-top: 152px;
+        margin-left: 30px;
+        transform: rotateZ(10deg);
+    }
+    100%{
+        margin-top: 150px;
+        margin-left: -10px;
+        transform: rotateZ(0deg);
+    }
+}
+
+
+@keyframes animar_pata_trasera{
+    0%{
+    margin-top: 183px;
+    margin-left: -40px;
+    transform: rotateZ(-42deg);
+    }
+    20%{
+    margin-top: 180px;
+    margin-left: -33px;
+    transform: rotateZ(-20deg);
+    }
+    50%{
+    margin-top: 174px;
+    margin-left: -30px;
+    transform: rotateZ(-10deg);
+    }
+    75%{
+    margin-top: 180px;
+    margin-left: -10px;
+    transform: rotateZ(-52deg);
+    }
+    100%{
+    margin-top: 183px;
+    margin-left: -40px;
+    transform: rotateZ(-42deg);
+    }
+}
+
+
+@keyframes animar_pata_delantera{
+    0%{
+    margin-top: 175px;
+    margin-left: 16px;
+    transform: rotateZ(75deg);
+    }
+    20%{
+    margin-top: 167px;
+    margin-left: 50px;
+    transform: rotateZ(0deg);
+    }
+    50%{
+    margin-top: 172px;
+    margin-left: 60px;
+    transform: rotateZ(20deg);
+    }
+    75%{
+    margin-top: 182px;
+    margin-left: 62px;
+    transform: rotateZ(33deg);
+    }
+    100%{
+    margin-top: 175px;
+    margin-left: 16px;
+    transform: rotateZ(75deg);
+    }
+}
+
+
+@keyframes animacion_texto {
+    0%{
+        margin-top: 120px;
+        transform: rotateX(0deg);
+        margin-left: 0px;
+        font-size: 10px;
+    }
+    25%{
+        margin-top: 115px;
+        transform: rotateZ(-30deg);
+        margin-left: -55px;
+        font-size: 12px;
+    }
+    50%{
+        margin-top: 120px;
+        transform: rotateX(0deg);
+        margin-left: 0px;
+        font-size: 10px;
+    }
+    75%{
+        margin-top: 115px;
+        transform: rotateZ(30deg);
+        margin-left: 55px;
+        font-size: 12px;
+    }
+    100%{
+        margin-top: 120px;
+        transform: rotateX(0deg);
+        margin-left: 0px;
+        font-size: 10px;
+    }
+}
+
+
+@import url(fonts/FlameBold.otf);
