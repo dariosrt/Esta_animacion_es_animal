@@ -11,6 +11,13 @@ body{
     justify-items: center;
 }
 
+main{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 #loading-container{
     width: 250px;
     height: 250px;
